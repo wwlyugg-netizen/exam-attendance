@@ -1,2 +1,3 @@
-# exam-attendance
-Daily attendance - Exam committee - College of Medical Technology Ajdabiya
+# التسجيل اليومي – لجنة الامتحانات
+
+كلية التقنية الطبية – أجدابيا. تطبيق ويب للهاتف يعمل بدون إنترنت بعد أول فتح. البيانات تُحفظ داخل كل هاتف فقط ولا تُرفع إلى أي مكان.
